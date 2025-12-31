@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="./script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="title">
+        <h1>DIBSBSS</a></h1>
+        <div class="subtitle">
+          <i class="fas fa-user-graduate"></i>
+          <h2>Student Registration Form</h2>
+        </div>
+      </div>
+      
+      <form
+        method="POST"
+        action="#"
+        data-netlify="true"
+        name="student-registration-form"
+      >
+        <div class="form">
+          <div class="form-section">
+            <h2>Personal Information</h2>
+
+            <div class="inputfield">
+              <label for="fname">First Name</label>
+              <input
+                type="text"
+                class="input"
+                id="fname"
+                name="fname"
+                placeholder="Enter your first name"
+                maxlength="30"
+                pattern="[A-Za-z\s\-]{1,32}"
+                title="Please enter valid name"
+                required
+              />
+            </div>
+
+            <div class="inputfield">
+              <label for="lname">Last Name</label>
+              <input
+                type="text"
+                class="input"
+                id="lname"
+                name="lname"
+                placeholder="Enter your last name"
+                maxlength="30"
+                pattern="[A-Za-z\s\-]{1,32}"
+                title="Please enter valid name"
+                required
+              />
+            </div>
+
+            <div class="inputfield">
+              <label>Gender</label>
+              <div class="radio-group">
+                <div class="radio-option">
+                  <input
+                    type="radio"
+                    name="gender"
+                    id="male"
+                    value="Male"
+                    required
+                  />
+                  <label for="male">Male</label>
+                </div>
+                <div class="radio-option">
+                  <input
+                    type="radio"
+                    name="gender"
+                    id="female"
+                    value="Female"
+                  />
+                  <label for="female">Female</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="inputfield">
+              <label for="dob">Date of Birth</label>
+              <input type="date" class="input" id="dob" name="dob" required />
+            </div>
+
+            <div class="inputfield">
+              <label for="age">Age</label>
+              <input
+                type="text"
+                class="input"
+                id="age"
+                name="age"
+                placeholder="Age will be calculated automatically"
+                readonly
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Contact Information</h2>
+
+            <div class="inputfield">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                class="input"
+                id="email"
+                name="email"
+                aria-label="Email Address"
+                placeholder="Enter your email"
+                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,63}$"
+                title="Please enter valid email"
+                required
+              />
+            </div>
+
+            <div class="inputfield">
+              <label for="phone-number">Phone Number</label>
+              <div class="phone-input">
+                <div class="custom-select">
+                  <select id="phone-code" name="phone-code">
+                    <option value="+251">+251
+                <input
+                  type="tel"
+                  class="input"
+                  name="phone-number"
+                  maxlength="10"
+                  id="phone-number"
+                  placeholder="Enter your phone number"
+                  pattern="[6-9]{1}[0-9]{9}"
+                  title="Please enter valid phone number"/>
+                  </option>
+              </div>
+            </div>
+            <div class="two-column-group">
+              <div class="inputfield">
+                <label for="state">State</label>
+                <div class="custom-select" required>
+                  <select id="state" name="zone" required>
+                    <option hidden>Select your zone</option>
+                    <option value="Arsi Zone">Arsi Zone</option>
+                    <option value="Bale Zone">Bale Zone</option>
+                    <option value="Borena Zone">Borena Zone</option>
+                    <option value="Buno Bedele Zone">Buno Bedele Zone</option>
+                    <option value="East Bale Zone">East Bale Zone</option>
+                    <option value="East Borena Zone">East Borena Zone</option>
+                    <option value="East Hararghe Zone">East Hararghe Zone</option>
+                    <option value="East Guji Zone"> East Guji Zone</option>
+                    <option value="East Shewa Zone">East Shewa Zone</option>
+                    <option value="East Welega Zone">East Welega Zone</option>
+                    <option value="Guji Zone">Guji Zone</option>
+                    <option value="Horo Guduru Welega Zone">Horo Guduru Welega Zone</option>
+                    <option value="Illubabor Zone">Illubabor Zone</option>
+                    <option value="Jimma Zone">Jimma Zone</option>
+                    <option value="Kelam Welega Zone">Kelam Welega Zone</option>
+                    <option value="North Shewa Zone">North Shewa Zone</option>
+                    <option value="Oromia Special Zone Surrounding Finfinne">Oromia Special Zone Surrounding Finfinne</option>
+                    <option value="Southwest Shewa Zone">Southwest Shewa Zone</option>
+                    <option value="West Arsi Zone">West Arsi Zone</option>
+                    <option value="West Bale Zone">West Bale Zone</option>
+                    <option value="West Hararghe Zone">West Hararghe Zone</option>
+                    <option value="West Guji Zone">West Guji Zone</option>
+                    <option value="West Shewa Zone">West Shewa Zone</option>
+                    <option value="West Welega Zone">West Welega Zone</option>
+                    <option value="Burayu Special Zone">Burayu Special Zone</option>
+                  </select>
+                </div>
+              </div>
+                          <div class="inputfield">
+              <label for="address">Address</label>
+              <textarea
+                class="textarea"
+                name="address"
+                id="address"
+                rows="1"
+                placeholder="Enter your address"
+                maxlength="100"
+                required
+              ></textarea>
+            </div>
+
+              <div class="inputfield">
+                <label for=" ID">ID number</label>
+                <input
+                  type="text"
+                  class="input"
+                  id="pincode"
+                  name="ID NO"
+                  placeholder="Enter your ID Number"
+                  maxlength="12"
+                  title="Please enter valid ID NO"
+                  required
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Security Information</h2>
+
+            <div class="inputfield">
+              <label for="password">Password</label>
+              <div class="password-container">
+                <input
+                  type="password"
+                  class="input"
+                  id="password"
+                  name="password"
+                  placeholder="Enter your password"
+                  autocomplete="off"
+                  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{10,}"
+                  title="Password must be atleast 10 characters with an uppercase, lowercase, number, and special character (@,$,!,%,?,&)."
+                  minlength="10"
+                  required
+                />
+                <i
+                  class="fas fa-eye toggle-password"
+                  data-target="password"
+                ></i>
+              </div>
+              <div class="password-strength">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+            </div>
+
+            <div class="inputfield">
+              <label for="confirm-password">Confirm Password</label>
+              <div class="password-container">
+                <input
+                  type="password"
+                  class="input"
+                  id="confirm-password"
+                  name="confirm-password"
+                  placeholder="Confirm password"
+                  autocomplete="off"
+                  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{10,}"
+                  title="Must match the password exactly"
+                  minlength="10"
+                  required
+                />
+                <i
+                  class="fas fa-eye toggle-password"
+                  data-target="confirm-password"
+                ></i>
+              </div>
+            </div>
+            <div id="password-message"></div>
+          </div>
+
+          <div class="form-section">
+            <h2>Additional Information</h2>
+
+            <div class="inputfield">
+              <label>Hobbies</label>
+              <div class="checkbox-group" required>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    name="hobbies"
+                    id="music"
+                    value="Music"
+                  />
+                  <label for="music">Music</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    name="hobbies"
+                    id="movies"
+                    value="Movies"
+                  />
+                  <label for="movies">Movies</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    name="hobbies"
+                    id="sports"
+                    value="Sports"
+                  />
+                  <label for="sports">Sports</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    name="hobbies"
+                    id="travel"
+                    value="Travel"
+                  />
+                  <label for="travel">Travel</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    name="hobbies"
+                    id="reading"
+                    value="Reading"
+                  />
+                  <label for="reading">Reading</label>
+                </div>
+                <div class="checkbox-option">
+                  <input
+                    type="checkbox"
+                    name="hobbies"
+                    id="gaming"
+                    value="Gaming"
+                  />
+                  <label for="gaming">Gaming</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="inputfield">
+              <label for="myfile">Profile Photo</label>
+              <div class="file-upload">
+                <input
+                  type="file"
+                  name="myfile"
+                  id="myfile"
+                  class="input-file"
+                  accept="image/*"
+                  required
+                />
+                <label for="myfile" class="file-label">
+                  <i class="fas fa-upload"></i>
+                  <span>Choose a file</span>
+                </label>
+                <div class="file-info">No file chosen (Max size: 2MB)</div>
+                <button
+                  type="button"
+                  id="remove-file"
+                  class="btn-remove-file"
+                  style="display: none"
+                  required
+                >
+                  <i class="fas fa-trash"></i> Remove
+                </button>
+              </div>
+            </div>
+
+            <div class="inputfield terms">
+              <label class="check">
+                <input type="checkbox" name="check" value="Declared" required />
+                <span class="checkmark"></span>
+              </label>
+              <p>
+                I hereby declare that the above information provided is true and
+                correct.
+              </p>
+            </div>
+
+            <div class="inputfield" required>
+              <div data-netlify-recaptcha="true"></div>
+            </div>
+
+            <div class="inputfield btns">
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-user-plus"></i> Register
+              </button>
+              <button type="reset" class="btn btn-secondary">
+                <i class="fas fa-redo"></i> Reset
+              </button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
